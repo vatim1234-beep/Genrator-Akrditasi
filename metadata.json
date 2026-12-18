@@ -1,0 +1,8 @@
+{
+  "name": "Generaor Bukti Fisik Akreditasi Madrasah 2026",
+  "description": "Generator Bukti Fisik dan Penilaian Mandiri Otomatis Instrumen Akreditasi BAN-PDM 2026 jenjang MTs dan MA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
